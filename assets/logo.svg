@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="Verdana, sans-serif">
+  <rect width="240" height="240" rx="36" fill="#f7f1de"/>
+  <rect x="0" y="150" width="240" height="26" fill="#e7dcbd"/>
+  <rect x="150" y="0" width="26" height="240" fill="#e7dcbd"/>
+  <path d="M28 196 C 80 196, 84 92, 140 92 L 214 92" fill="none" stroke="#c0392b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M28 196 C 92 196, 150 196, 196 150" fill="none" stroke="#1d6fb8" stroke-width="11" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <circle cx="28" cy="196" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="7"/>
+  <circle cx="140" cy="92" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="7"/>
+  <circle cx="214" cy="92" r="14" fill="#ffffff" stroke="#1e8449" stroke-width="7"/>
+  <g>
+    <rect x="52" y="34" width="104" height="58" rx="12" fill="#17365d"/>
+    <rect x="62" y="44" width="84" height="24" rx="5" fill="#bfe3f2"/>
+    <rect x="62" y="74" width="84" height="8" rx="4" fill="#ffd94d"/>
+    <circle cx="76" cy="96" r="11" fill="#263238"/><circle cx="76" cy="96" r="5" fill="#cfd8dc"/>
+    <circle cx="132" cy="96" r="11" fill="#263238"/><circle cx="132" cy="96" r="5" fill="#cfd8dc"/>
+    <text x="104" y="61" font-size="17" font-weight="bold" text-anchor="middle" fill="#17365d">797</text>
+  </g>
+  <text x="120" y="230" font-size="15" font-weight="bold" text-anchor="middle" fill="#17365d">ARA 797</text>
+</svg>
